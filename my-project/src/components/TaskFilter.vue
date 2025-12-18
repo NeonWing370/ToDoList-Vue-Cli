@@ -1,8 +1,8 @@
 <template>
   <div class="btn-group mb-3">
-    <button class="btn btn-outline-primary" @click="set('all')">All</button>
-    <button class="btn btn-outline-primary" @click="set('active')">Active</button>
-    <button class="btn btn-outline-primary" @click="set('completed')">Completed</button>
+    <button class="btn btn-outline-primary" @click="set('all')">Всі</button>
+    <button class="btn btn-outline-primary" @click="set('active')">Активні</button>
+    <button class="btn btn-outline-primary" @click="set('completed')">Завершені</button>
   </div>
 </template>
 
@@ -11,4 +11,9 @@ import { useTaskStore } from '../stores/taskStore'
 
 const store = useTaskStore()
 const set = (value) => store.setFilter(value)
-</script>
+</script> 
+
+
+
+
+

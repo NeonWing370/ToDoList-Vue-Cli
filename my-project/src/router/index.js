@@ -2,6 +2,8 @@ import { createRouter, createWebHistory } from 'vue-router'
 import HomePage from '../pages/HomePage.vue'
 import TaskDetails from '../pages/TaskDetails.vue'
 
+
+
 const routes = [
   {
     path: '/',

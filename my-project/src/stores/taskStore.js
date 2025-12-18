@@ -21,12 +21,14 @@ export const useTaskStore = defineStore('tasks', {
   actions: {
     saveToLocalStorage() {
       localStorage.setItem('tasks', JSON.stringify(this.tasks))
+      
     },
 
     addTask(task) {
       this.tasks.push(task)
       this.saveToLocalStorage()
     },
+    
 
     deleteTask(id) {
       this.tasks = this.tasks.filter(task => task.id !== id)

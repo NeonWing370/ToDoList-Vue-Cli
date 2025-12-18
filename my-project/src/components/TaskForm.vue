@@ -1,5 +1,5 @@
 <template>
-  <form @submit.prevent="submitForm" class="card card-body mb-3">
+  <form @submit.prevent="submitForm" class="card card-task mb-3">
     <input
       v-model="title"
       class="form-control mb-2"
@@ -14,7 +14,7 @@
 
     <div v-if="error" class="text-danger mb-2">{{ error }}</div>
 
-    <button class="btn btn-primary">Add Task</button>
+    <button class="btn btn-primary">Додати завдання</button>
   </form>
 </template>
 
@@ -30,7 +30,7 @@ const error = ref('')
 
 const submitForm = () => {
   if (!title.value.trim() || !description.value.trim()) {
-    error.value = 'All fields are required'
+    error.value = 'Треба заповнити всі поля'
     return
   }
 
